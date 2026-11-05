@@ -29,24 +29,32 @@ export function CTA() {
           <p className="mx-auto mt-4 max-w-md text-lg text-pretty text-forest">
             {launch.text}
           </p>
-          <a
-            href={siteConfig.links.playStore}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={cn(
-              buttonVariants({ variant: "default" }),
-              "mt-8 h-12 gap-2 rounded-full px-6 text-base font-bold"
-            )}
-          >
-            <FaGooglePlay className="size-5" aria-hidden />
-            {launch.playLabel}
-          </a>
-          {/* Words, not a badge: an App Store badge that goes nowhere reads
-              as a broken button. */}
-          <p className="mt-4 flex items-center justify-center gap-2 text-sm font-semibold text-forest">
-            <FaApple className="size-4 shrink-0" aria-hidden />
-            <span className="text-balance">{launch.appStore}</span>
-          </p>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <a
+              href={siteConfig.links.playStore}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={cn(
+                buttonVariants({ variant: "default" }),
+                "h-12 gap-2 rounded-full px-6 text-base font-bold"
+              )}
+            >
+              <FaGooglePlay className="size-5" aria-hidden />
+              {launch.playLabel}
+            </a>
+            <a
+              href={siteConfig.links.appStore}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={cn(
+                buttonVariants({ variant: "default" }),
+                "h-12 gap-2 rounded-full px-6 text-base font-bold"
+              )}
+            >
+              <FaApple className="size-5" aria-hidden />
+              {launch.appStoreLabel}
+            </a>
+          </div>
         </div>
       </div>
     </section>

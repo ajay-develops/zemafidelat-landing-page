@@ -14,7 +14,7 @@ export function getStructuredData() {
     "@type": "MobileApplication",
     "@id": `${siteConfig.url}/#app`,
     name: siteConfig.name,
-    operatingSystem: "Android",
+    operatingSystem: "Android, iOS",
     applicationCategory: "EducationalApplication",
     offers: {
       "@type": "Offer",
@@ -22,8 +22,7 @@ export function getStructuredData() {
       priceCurrency: "USD",
     },
     description: siteConfig.heroDescription,
-    // Add the App Store link once the iPhone version is live.
-    downloadUrl: siteConfig.links.playStore,
+    downloadUrl: [siteConfig.links.playStore, siteConfig.links.appStore],
   };
 
   const faqPage = {

@@ -33,8 +33,7 @@ export const siteConfig = {
   description: "Learn to read & write Tigrinya fidel in 10 minutes a day.",
   /* For search results and link previews; the hero shows `hero.lead`. */
   heroDescription:
-    // Switch the last sentence to "Free on Android and iPhone." once the App Store is live.
-    "Bite-sized lessons, letter tracing, word games and a new puzzle every day, so you or your kids can finally read Tigrinya. Free on Google Play now, and coming soon to iPhone.",
+    "Bite-sized lessons, letter tracing, word games and a new puzzle every day, so you or your kids can finally read Tigrinya. Free on Android and iPhone.",
   /* The header button. It scrolls to the store band at the bottom. */
   cta: "Get the app",
   url: process.env.NEXT_PUBLIC_APP_URL || "https://zemafidelat.com",
@@ -55,6 +54,7 @@ export const siteConfig = {
     download: apkDownloadUrl,
     launch: "#get-the-app",
     playStore: "https://play.google.com/store/apps/details?id=com.zemafidelat.app",
+    appStore: "https://apps.apple.com/app/id6813305694",
   },
   navLinks: [
     { href: "#how-it-works", text: "How it works" },
@@ -72,7 +72,7 @@ export const siteConfig = {
 
   hero: {
     /* Two parts, so a narrow screen wraps at the dot, not mid-phrase. */
-    badge: ["Now on Google Play", "100% free"],
+    badge: ["On Google Play & the App Store", "100% free"],
     /* The headline is split so the Tigrinya word can carry its own colour. */
     titleStart: "Learn to read & write",
     titleFidel: "ፊደል",
@@ -355,16 +355,16 @@ export const siteConfig = {
     {
       question: "When does the app launch?",
       answer:
-        "It's out now on Google Play. The iPhone version is with Apple for review and will follow soon on the App Store.",
+        "It's out now, free on Google Play for Android and on the App Store for iPhone.",
     },
   ],
 
-  /* The bottom band: the Google Play button, and the App Store until it is live. */
+  /* The bottom band: the Google Play and App Store buttons. */
   launch: {
-    title: "Out now on Android.",
-    text: "Zema Fidelat is free for the whole family on Google Play. The iPhone version is coming soon.",
+    title: "Out now on Android and iPhone.",
+    text: "Zema Fidelat is free for the whole family on Google Play and the App Store.",
     playLabel: "Get it on Google Play",
-    appStore: "App Store: coming soon",
+    appStoreLabel: "Download on the App Store",
   },
 };
 
