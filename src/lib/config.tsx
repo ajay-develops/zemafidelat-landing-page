@@ -68,6 +68,7 @@ export const siteConfig = {
     { href: "/privacy", text: "Privacy Policy" },
     { href: "/terms", text: "Terms" },
     { href: "/delete-account", text: "Delete your account" },
+    { href: "/changelog", text: "What's new" },
   ],
 
   hero: {

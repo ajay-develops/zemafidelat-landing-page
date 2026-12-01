@@ -1,3 +1,4 @@
+import { changelog } from "@/lib/changelog";
 import { siteConfig } from "@/lib/config";
 import { deleteAccountGuide } from "@/lib/legal/delete-account";
 import { privacyPolicy } from "@/lib/legal/privacy-policy";
@@ -9,6 +10,8 @@ const legalPages = [
   { path: "/terms", updatedAt: termsAndConditions.updatedAt },
   { path: "/delete-account", updatedAt: deleteAccountGuide.updatedAt },
 ];
+
+const changelogPage = { path: "/changelog", updatedAt: changelog.updatedAt };
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -24,5 +27,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
       priority: 0.3,
     })),
+    {
+      url: `${siteConfig.url}${changelogPage.path}`,
+      lastModified: new Date(changelogPage.updatedAt),
+      changeFrequency: "monthly",
+      priority: 0.4,
+    },
   ];
 }
