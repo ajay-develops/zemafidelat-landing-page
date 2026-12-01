@@ -1,4 +1,4 @@
-# Zema Fidelat Landing Page
+# Zema Fidelat Landing Page.
 
 Marketing site for [Zema Fidelat](https://zemafidelat.com) — a free language learning app for Android.
 
